@@ -2,701 +2,917 @@
 <html lang="fr">
 
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Kiné Wade | Portfolio</title>
+    <title>Kiné Wade | Portfolio</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-<style>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
 
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-    font-family: 'Poppins', sans-serif;
-}
+        html {
+            scroll-behavior: smooth;
+        }
 
-html {
-    scroll-behavior: smooth;
-}
+        body {
+            background: linear-gradient(135deg, #2b1055, #4c2a7c, #7597de);
+            background-attachment: fixed;
+            color: white;
+            padding: 40px 20px;
+        }
 
-body {
-    background: linear-gradient(135deg, #2b1055, #4c2a7c, #7597de);
-    background-attachment: fixed;
-    color: white;
-    padding: 40px 20px;
-}
+        header {
+            text-align: center;
+            margin-bottom: 45px;
+        }
 
-header {
-    text-align: center;
-    margin-bottom: 45px;
-}
+        header h1 {
+            font-size: 3rem;
+            color: white;
+            text-shadow: 0 2px 10px rgba(255, 112, 166, 0.5);
+        }
 
-header h1 {
-    font-size: 3rem;
-    color: white;
-    text-shadow: 0 2px 10px rgba(255, 112, 166, 0.5);
-}
+        header h2 {
+            color: #ff9ebb;
+            font-weight: 400;
+            font-size: 1.3rem;
+        }
 
-header h2 {
-    color: #ff9ebb;
-    font-weight: 400;
-    font-size: 1.3rem;
-}
+        /* MENU DEFILANT */
 
-/* MENU DEFILANT */
+        .menu-defilant {
+            width: 100%;
+            overflow: hidden;
+            margin: 30px 0;
+        }
 
-.menu-defilant {
-    width: 100%;
-    overflow: hidden;
-    margin: 30px 0;
-}
+        .menu-piste {
+            display: flex;
+            width: max-content;
+            animation: defilementMenu 60s linear infinite;
+        }
 
-.menu-piste {
-    display: flex;
-    width: max-content;
-    animation: defilementMenu 60s linear infinite;
-}
+        .menu-groupe {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 12px 8px;
+            flex-shrink: 0;
+        }
 
-.menu-groupe {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    padding: 12px 8px;
-    flex-shrink: 0;
-}
+        .menu-groupe a {
+            white-space: nowrap;
+            text-decoration: none;
+            color: white;
+            padding: 10px 18px;
+            border: 1px solid #ff70a6;
+            border-radius: 25px;
+            background: rgba(255, 112, 166, 0.15);
+            transition: 0.3s;
+        }
 
-.menu-groupe a {
-    white-space: nowrap;
-    text-decoration: none;
-    color: white;
-    padding: 10px 18px;
-    border: 1px solid #ff70a6;
-    border-radius: 25px;
-    background: rgba(255, 112, 166, 0.15);
-    transition: 0.3s;
-}
+        .menu-groupe a:hover {
+            background: #ff70a6;
+            color: #2b1055;
+        }
 
-.menu-groupe a:hover {
-    background: #ff70a6;
-    color: #2b1055;
-}
+        @keyframes defilementMenu {
+            from {
+                transform: translateX(0);
+            }
 
-@keyframes defilementMenu {
-    from {
-        transform: translateX(0);
-    }
-    to {
-        transform: translateX(-50%);
-    }
-}
+            to {
+                transform: translateX(-50%);
+            }
+        }
 
-.menu-defilant:hover .menu-piste {
-    animation-play-state: paused;
-}
+        .menu-defilant:hover .menu-piste {
+            animation-play-state: paused;
+        }
 
-/* SECTIONS */
+        /* SECTIONS */
 
-.section {
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 2px solid rgba(255, 112, 166, 0.4);
-    border-radius: 25px;
-    max-width: 900px;
-    margin: 35px auto;
-    padding: 35px;
-    box-shadow:
-        0 10px 30px rgba(0, 0, 0, 0.3),
-        0 0 20px rgba(255, 112, 166, 0.2);
-    transition: 0.3s;
-    scroll-margin-top: 20px;
-}
+        .section {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 2px solid rgba(255, 112, 166, 0.4);
+            border-radius: 25px;
+            max-width: 900px;
+            margin: 35px auto;
+            padding: 35px;
+            box-shadow:
+                0 10px 30px rgba(0, 0, 0, 0.3),
+                0 0 20px rgba(255, 112, 166, 0.2);
+            transition: 0.3s;
+            scroll-margin-top: 20px;
+        }
 
-.section:hover {
-    border-color: rgba(255, 112, 166, 0.8);
-}
+        .section:hover {
+            border-color: rgba(255, 112, 166, 0.8);
+        }
 
-h3 {
-    color: #ff9ebb;
-    font-size: 1.8rem;
-    margin-bottom: 20px;
-    text-align: center;
-    border-bottom: 2px dashed #ff70a6;
-    display: table;
-    margin-left: auto;
-    margin-right: auto;
-    padding-bottom: 8px;
-}
+        h3 {
+            color: #ff9ebb;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            text-align: center;
+            border-bottom: 2px dashed #ff70a6;
+            display: table;
+            margin-left: auto;
+            margin-right: auto;
+            padding-bottom: 8px;
+        }
 
-p {
-    line-height: 1.8;
-    color: white;
-    font-size: 1rem;
-}
+        p {
+            line-height: 1.8;
+            color: white;
+            font-size: 1rem;
+        }
 
-/* PRESENTATION */
+        /* PRESENTATION */
 
-.profile {
-    text-align: center;
-}
+        .profile {
+            text-align: center;
+        }
 
-.profile-photo {
-    width: 180px;
-    height: 180px;
-    aspect-ratio: 1 / 1;
-    flex-shrink: 0;
-    border-radius: 50%;
-    border: 4px solid #ff70a6;
-    box-shadow: 0 0 25px rgba(255, 112, 166, 0.5);
-    object-fit: cover;
-    object-position: center 20%;
-    margin-bottom: 20px;
-}
+        .profile-photo {
+            width: 180px;
+            height: 180px;
+            aspect-ratio: 1 / 1;
+            flex-shrink: 0;
+            border-radius: 50%;
+            border: 4px solid #ff70a6;
+            box-shadow: 0 0 25px rgba(255, 112, 166, 0.5);
+            object-fit: cover;
+            object-position: center 20%;
+            margin-bottom: 20px;
+        }
 
-.subtitle {
-    color: #e2c0ff;
-    font-size: 1.2rem;
-    margin-bottom: 15px;
-}
+        .subtitle {
+            color: #e2c0ff;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
 
-/* CARTES */
+        /* CARTES */
 
-.cards {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-}
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
 
-.card {
-    background: rgba(0, 0, 0, 0.15);
-    padding: 20px;
-    border-radius: 15px;
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    margin-bottom: 15px;
-}
+        .card {
+            background: rgba(0, 0, 0, 0.15);
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            margin-bottom: 15px;
+        }
 
-.card h4 {
-    color: #e2c0ff;
-    margin-bottom: 10px;
-    font-size: 1.2rem;
-}
+        .card h4 {
+            color: #e2c0ff;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
 
-.card p {
-    color: #ffd6e0;
-}
+        .card p {
+            color: #ffd6e0;
+        }
 
-ul {
-    padding-left: 20px;
-    line-height: 2;
-    color: #ffd6e0;
-}
+        ul {
+            padding-left: 20px;
+            line-height: 2;
+            color: #ffd6e0;
+        }
 
-.date {
-    color: #ff9ebb;
-    font-weight: 600;
-}
+        .date {
+            color: #ff9ebb;
+            font-weight: 600;
+        }
 
-/* COMPETENCES */
+        /* COMPETENCES */
 
-.competence {
-    margin: 20px 0;
-}
+        .competence {
+            margin: 20px 0;
+        }
 
-.competence-info {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 8px;
-    color: #ffd6e0;
-    font-size: 0.95rem;
-}
+        .competence-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+            color: #ffd6e0;
+            font-size: 0.95rem;
+        }
 
-.competence-info span:last-child {
-    font-weight: 600;
-    color: #ff9ebb;
-}
+        .competence-info span:last-child {
+            font-weight: 600;
+            color: #ff9ebb;
+        }
 
-.barre {
-    width: 100%;
-    height: 12px;
-    background: rgba(255, 255, 255, 0.15);
-    border-radius: 20px;
-    overflow: hidden;
-}
+        .barre {
+            width: 100%;
+            height: 12px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            overflow: hidden;
+        }
 
-.progression {
-    height: 100%;
-    background: linear-gradient(90deg, #ff70a6, #e2c0ff);
-    border-radius: 20px;
-}
+        .progression {
+            height: 100%;
+            background: linear-gradient(90deg, #ff70a6, #e2c0ff);
+            border-radius: 20px;
+        }
 
-/* LANGUES ET INTERETS */
+        /* LANGUES ET INTERETS */
 
-.tag {
-    display: inline-block;
-    background: rgba(255, 112, 166, 0.2);
-    border: 1px solid #ff70a6;
-    border-radius: 20px;
-    padding: 8px 15px;
-    margin: 6px;
-    color: white;
-}
+        .tag {
+            display: inline-block;
+            background: rgba(255, 112, 166, 0.2);
+            border: 1px solid #ff70a6;
+            border-radius: 20px;
+            padding: 8px 15px;
+            margin: 6px;
+            color: white;
+        }
 
-/* CONTACT */
+        /* CONTACT */
 
-.contact {
-    text-align: center;
-}
+        .contact {
+            text-align: center;
+        }
 
-.contact-links {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin-top: 25px;
-}
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 25px;
+        }
 
-.contact-links a {
-    display: inline-block;
-    padding: 12px 25px;
-    background: #ff70a6;
-    color: #2b1055;
-    text-decoration: none;
-    border-radius: 25px;
-    font-weight: 700;
-    transition: 0.3s;
-}
+        .contact-links a {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #ff70a6;
+            color: #2b1055;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
 
-.contact-links a:hover {
-    background: #ff9ebb;
-    transform: translateY(-3px);
-}
+        .contact-links a:hover {
+            background: #ff9ebb;
+            transform: translateY(-3px);
+        }
 
-/* BOUTONS LANGUE */
+        /* BOUTONS LANGUE */
 
-.language-switch {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    margin-top: 18px;
-}
+        .language-switch {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 18px;
+        }
 
-.language-switch button {
-    cursor: pointer;
-    border: 1px solid #ff70a6;
-    border-radius: 22px;
-    padding: 8px 18px;
-    background: rgba(255, 112, 166, 0.15);
-    color: white;
-    font-weight: 600;
-    transition: 0.3s;
-}
+        .language-switch button {
+            cursor: pointer;
+            border: 1px solid #ff70a6;
+            border-radius: 22px;
+            padding: 8px 18px;
+            background: rgba(255, 112, 166, 0.15);
+            color: white;
+            font-weight: 600;
+            transition: 0.3s;
+        }
 
-.language-switch button:hover,
-.language-switch button.active {
-    background: #ff70a6;
-    color: #2b1055;
-}
+        .language-switch button:hover,
+        .language-switch button.active {
+            background: #ff70a6;
+            color: #2b1055;
+        }
 
-/* TELEPHONES */
+        /* TELEPHONES */
 
-@media (max-width: 650px) {
+        @media (max-width: 650px) {
 
-    body {
-        padding: 25px 12px;
-    }
+            body {
+                padding: 25px 12px;
+            }
 
-    header h1 {
-        font-size: 2.2rem;
-    }
+            header h1 {
+                font-size: 2.2rem;
+            }
 
-    header h2 {
-        font-size: 1rem;
-    }
+            header h2 {
+                font-size: 1rem;
+            }
 
-    .section {
-        padding: 25px 20px;
-    }
+            .section {
+                padding: 25px 20px;
+            }
 
-    .cards {
-        grid-template-columns: 1fr;
-    }
+            .cards {
+                grid-template-columns: 1fr;
+            }
 
-    .menu-groupe {
-        gap: 8px;
-    }
+            .menu-groupe {
+                gap: 8px;
+            }
 
-    .menu-groupe a {
-        padding: 8px 12px;
-        font-size: 0.9rem;
-    }
+            .menu-groupe a {
+                padding: 8px 12px;
+                font-size: 0.9rem;
+            }
 
-    h3 {
-        font-size: 1.5rem;
-    }
-}
+            h3 {
+                font-size: 1.5rem;
+            }
+        }
 
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
 
-    .menu-piste {
-        animation: none;
-    }
-}
+            .menu-piste {
+                animation: none;
+            }
+        }
 
-</style>
+    </style>
 </head>
 
 <body>
 
-<header>
+    <header>
 
-    <h1>KINÉ WADE</h1>
+        <h1>KINÉ WADE</h1>
 
-    <h2 data-fr="Étudiante en Réseaux et Télécommunications"
-        data-en="Student in Networks and Telecommunications">
-        Étudiante en Réseaux et Télécommunications
-    </h2>
+        <h2
+            data-fr="Étudiante en Réseaux et Télécommunications"
+            data-en="Student in Networks and Telecommunications">
+            Étudiante en Réseaux et Télécommunications
+        </h2>
 
-    <div class="language-switch">
+        <div class="language-switch">
 
-        <button type="button" id="lang-fr" class="active">
-            Français
-        </button>
+            <button type="button" id="lang-fr" class="active">
+                Français
+            </button>
 
-        <button type="button" id="lang-en">
-            English
-        </button>
-
-    </div>
-
-    <nav class="menu-defilant">
-
-        <div class="menu-piste">
-
-            <div class="menu-groupe">
-
-                <a href="#presentation" data-fr="Présentation" data-en="About Me">Présentation</a>
-                <a href="#formation" data-fr="Mes Formations" data-en="My Education">Mes Formations</a>
-                <a href="#competences" data-fr="Compétences" data-en="Skills">Compétences</a>
-                <a href="#langues" data-fr="Langues" data-en="Languages">Langues</a>
-                <a href="#interets" data-fr="Intérêts" data-en="Interests">Intérêts</a>
-                <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
-
-            </div>
-
-            <div class="menu-groupe" aria-hidden="true">
-
-                <a href="#presentation" tabindex="-1">Présentation</a>
-                <a href="#formation" tabindex="-1">Mes Formations</a>
-                <a href="#competences" tabindex="-1">Compétences</a>
-                <a href="#langues" tabindex="-1">Langues</a>
-                <a href="#interets" tabindex="-1">Intérêts</a>
-                <a href="#contact" tabindex="-1">Contact</a>
-
-            </div>
+            <button type="button" id="lang-en">
+                English
+            </button>
 
         </div>
 
-    </nav>
+        <nav class="menu-defilant">
 
-</header>
+            <div class="menu-piste">
 
-<!-- PRESENTATION -->
+                <div class="menu-groupe">
 
-<section class="section profile" id="presentation">
+                    <a href="#presentation" data-fr="Présentation" data-en="About Me">Présentation</a>
 
-    <img src="images/Photo.jpeg"
-         alt="Photo de Kiné Wade"
-         class="profile-photo">
+                    <a href="#formation" data-fr="Mes Formations" data-en="My Education">Mes Formations</a>
 
-    <h3 data-fr="À propos de moi" data-en="About Me">À propos de moi</h3>
+                    <a href="#competences" data-fr="Compétences" data-en="Skills">Compétences</a>
 
-    <p class="subtitle"
-       data-fr="Passionnée par les technologies numériques et les réseaux informatiques"
-       data-en="Passionate about digital technologies and computer networks">
-       Passionnée par les technologies numériques et les réseaux informatiques
-    </p>
+                    <a href="#langues" data-fr="Langues" data-en="Languages">Langues</a>
 
-    <p data-fr="Je suis Kiné Wade, étudiante en BUT Réseaux et Télécommunications à l'IUT de Béziers. Sérieuse, motivée et passionnée par les systèmes informatiques, je souhaite développer mes compétences dans les réseaux informatiques, les télécommunications et la cybersécurité."
-       data-en="I am Kine Wade, a student in Networks and Telecommunications at the IUT of Beziers. I am serious, motivated and passionate about computer systems. I want to develop my skills in computer networks, telecommunications and cybersecurity.">
-       Je suis Kiné Wade, étudiante en BUT Réseaux et Télécommunications à l'IUT de Béziers. Sérieuse, motivée et passionnée par les systèmes informatiques, je souhaite développer mes compétences dans les réseaux informatiques, les télécommunications et la cybersécurité.
-    </p>
+                    <a href="#interets" data-fr="Intérêts" data-en="Interests">Intérêts</a>
 
-    <br>
+                    <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
 
-    <p data-fr="Mon parcours scolaire, marqué par l'obtention du baccalauréat avec la mention Bien et du BFEM en terminant première du centre, témoigne de mon engagement, de ma rigueur et de ma volonté de réussir."
-       data-en="My academic journey, marked by obtaining my scientific baccalaureate with honours and finishing first at my BFEM examination centre, reflects my commitment, discipline and determination to succeed.">
-       Mon parcours scolaire, marqué par l'obtention du baccalauréat avec la mention Bien et du BFEM en terminant première du centre, témoigne de mon engagement, de ma rigueur et de ma volonté de réussir.
-    </p>
+                </div>
 
-</section>
+                <div class="menu-groupe" aria-hidden="true">
 
-<!-- FORMATIONS -->
+                    <a href="#presentation" tabindex="-1">Présentation</a>
 
-<section class="section" id="formation">
+                    <a href="#formation" tabindex="-1">Mes Formations</a>
 
-    <h3 data-fr="Mes Formations" data-en="My Education">Mes Formations</h3>
+                    <a href="#competences" tabindex="-1">Compétences</a>
 
-    <div class="card">
+                    <a href="#langues" tabindex="-1">Langues</a>
 
-        <p class="date">2026/2027 — En cours</p>
+                    <a href="#interets" tabindex="-1">Intérêts</a>
 
-        <h4 data-fr="BUT Réseaux et Télécommunications"
-            data-en="Bachelor's Degree in Networks and Telecommunications">
-            BUT Réseaux et Télécommunications
-        </h4>
+                    <a href="#contact" tabindex="-1">Contact</a>
 
-        <p>IUT de Béziers — France</p>
+                </div>
 
-        <ul>
-            <li data-fr="Formation aux réseaux informatiques." data-en="Training in computer networks.">Formation aux réseaux informatiques.</li>
-            <li data-fr="Étude des télécommunications." data-en="Study of telecommunications.">Étude des télécommunications.</li>
-            <li data-fr="Découverte des systèmes et infrastructures réseau." data-en="Introduction to network systems and infrastructure.">Découverte des systèmes et infrastructures réseau.</li>
-        </ul>
+            </div>
 
-    </div>
+        </nav>
 
-    <div class="card">
+    </header>
 
-        <p class="date">2026</p>
 
-        <h4 data-fr="Baccalauréat scientifique — Sciences expérimentales"
-            data-en="Scientific Baccalaureate — Experimental Sciences">
-            Baccalauréat scientifique — Sciences expérimentales
-        </h4>
+    <!-- PRESENTATION -->
 
-        <p data-fr="Mention Bien" data-en="Honours">Mention Bien</p>
+    <section class="section profile" id="presentation">
 
-        <p>Lycée Cheikh Hamidou Kane de Mbao</p>
+        <!-- PHOTO CORRIGEE -->
+        <img src="./Photo.jpeg"
+             alt="Photo de Kiné Wade"
+             class="profile-photo">
 
-        <p>Grand Mbao, Sénégal</p>
+        <h3 data-fr="À propos de moi" data-en="About Me">
+            À propos de moi
+        </h3>
 
-    </div>
+        <p class="subtitle"
+           data-fr="Passionnée par les technologies numériques et les réseaux informatiques"
+           data-en="Passionate about digital technologies and computer networks">
+            Passionnée par les technologies numériques et les réseaux informatiques
+        </p>
 
-    <div class="card">
+        <p
+            data-fr="Je suis Kiné Wade, étudiante en BUT Réseaux et Télécommunications à l'IUT de Béziers. Sérieuse, motivée et passionnée par les systèmes informatiques, je souhaite développer mes compétences dans les réseaux informatiques, les télécommunications et la cybersécurité."
+            data-en="I am Kine Wade, a student in Networks and Telecommunications at the IUT of Beziers. I am serious, motivated and passionate about computer systems. I want to develop my skills in computer networks, telecommunications and cybersecurity.">
 
-        <h4>BFEM — Première du centre</h4>
+            Je suis Kiné Wade, étudiante en BUT Réseaux et Télécommunications à l'IUT de Béziers. Sérieuse, motivée et passionnée par les systèmes informatiques, je souhaite développer mes compétences dans les réseaux informatiques, les télécommunications et la cybersécurité.
 
-        <p>Institut Saint François d'Assise</p>
+        </p>
 
-        <p>Tivaoune Peulh, Sénégal</p>
+        <br>
 
-    </div>
+        <p
+            data-fr="Mon parcours scolaire, marqué par l'obtention du baccalauréat avec la mention Bien et du BFEM en terminant première du centre, témoigne de mon engagement, de ma rigueur et de ma volonté de réussir."
+            data-en="My academic journey, marked by obtaining my scientific baccalaureate with honours and finishing first at my BFEM examination centre, reflects my commitment, discipline and determination to succeed.">
 
-</section>
+            Mon parcours scolaire, marqué par l'obtention du baccalauréat avec la mention Bien et du BFEM en terminant première du centre, témoigne de mon engagement, de ma rigueur et de ma volonté de réussir.
 
-<!-- COMPETENCES -->
+        </p>
 
-<section class="section" id="competences">
+    </section>
 
-    <h3 data-fr="Mes Compétences" data-en="My Skills">Mes Compétences</h3>
 
-    <div class="cards">
+    <!-- FORMATIONS -->
+
+    <section class="section" id="formation">
+
+        <h3 data-fr="Mes Formations" data-en="My Education">
+            Mes Formations
+        </h3>
 
         <div class="card">
 
-            <h4 data-fr="Compétences techniques" data-en="Technical Skills">
-                Compétences techniques
+            <p class="date">2026/2027 — En cours</p>
+
+            <h4
+                data-fr="BUT Réseaux et Télécommunications"
+                data-en="Bachelor's Degree in Networks and Telecommunications">
+
+                BUT Réseaux et Télécommunications
+
             </h4>
 
-            <div class="competence">
-                <div class="competence-info">
-                    <span data-fr="Réseaux informatiques" data-en="Computer Networks">Réseaux informatiques</span>
-                    <span>75%</span>
-                </div>
-                <div class="barre">
-                    <div class="progression" style="width:75%;"></div>
-                </div>
-            </div>
-
-            <div class="competence">
-                <div class="competence-info">
-                    <span data-fr="Systèmes numériques" data-en="Digital Systems">Systèmes numériques</span>
-                    <span>70%</span>
-                </div>
-                <div class="barre">
-                    <div class="progression" style="width:70%;"></div>
-                </div>
-            </div>
-
-            <div class="competence">
-                <div class="competence-info">
-                    <span data-fr="Télécommunications" data-en="Telecommunications">Télécommunications</span>
-                    <span>45%</span>
-                </div>
-                <div class="barre">
-                    <div class="progression" style="width:45%;"></div>
-                </div>
-            </div>
-
-            <div class="competence">
-                <div class="competence-info">
-                    <span data-fr="Cybersécurité" data-en="Cybersecurity">Cybersécurité</span>
-                    <span>55%</span>
-                </div>
-                <div class="barre">
-                    <div class="progression" style="width:55%;"></div>
-                </div>
-            </div>
-
-            <div class="competence">
-                <div class="competence-info">
-                    <span data-fr="Câblage et certification Ethernet (SAÉ)"
-                          data-en="Ethernet Cabling and Certification (SAÉ)">
-                        Câblage et certification Ethernet (SAÉ)
-                    </span>
-                    <span>85%</span>
-                </div>
-                <div class="barre">
-                    <div class="progression" style="width:85%;"></div>
-                </div>
-            </div>
-
-        </div>
-
-        <div class="card">
-
-            <h4 data-fr="Compétences professionnelles" data-en="Professional Skills">
-                Compétences professionnelles
-            </h4>
+            <p>IUT de Béziers — France</p>
 
             <ul>
-                <li data-fr="Rigueur et organisation." data-en="Discipline and organisation.">Rigueur et organisation.</li>
-                <li data-fr="Analyse et résolution de problèmes." data-en="Analysis and problem-solving.">Analyse et résolution de problèmes.</li>
-                <li data-fr="Esprit logique." data-en="Logical thinking.">Esprit logique.</li>
-                <li data-fr="Autonomie." data-en="Independence.">Autonomie.</li>
-                <li data-fr="Esprit d'équipe." data-en="Teamwork.">Esprit d'équipe.</li>
-                <li data-fr="Persévérance." data-en="Perseverance.">Persévérance.</li>
+
+                <li
+                    data-fr="Formation aux réseaux informatiques."
+                    data-en="Training in computer networks.">
+                    Formation aux réseaux informatiques.
+                </li>
+
+                <li
+                    data-fr="Étude des télécommunications."
+                    data-en="Study of telecommunications.">
+                    Étude des télécommunications.
+                </li>
+
+                <li
+                    data-fr="Découverte des systèmes et infrastructures réseau."
+                    data-en="Introduction to network systems and infrastructure.">
+                    Découverte des systèmes et infrastructures réseau.
+                </li>
+
             </ul>
 
         </div>
 
-    </div>
 
-</section>
+        <div class="card">
 
-<!-- LANGUES -->
+            <p class="date">2026</p>
 
-<section class="section" id="langues">
+            <h4
+                data-fr="Baccalauréat scientifique — Sciences expérimentales"
+                data-en="Scientific Baccalaureate — Experimental Sciences">
 
-    <h3 data-fr="Mes Langues" data-en="My Languages">Mes Langues</h3>
+                Baccalauréat scientifique — Sciences expérimentales
 
-    <div style="text-align:center;">
+            </h4>
 
-        <span class="tag" data-fr="Français — Bonne maîtrise" data-en="French — Good proficiency">Français — Bonne maîtrise</span>
+            <p data-fr="Mention Bien" data-en="Honours">
+                Mention Bien
+            </p>
 
-        <span class="tag" data-fr="Wolof — Bonne maîtrise" data-en="Wolof — Good proficiency">Wolof — Bonne maîtrise</span>
+            <p>Lycée Cheikh Hamidou Kane de Mbao</p>
 
-        <span class="tag" data-fr="Anglais — Pratique orale occasionnelle" data-en="English — Occasional speaking practice">Anglais — Pratique orale occasionnelle</span>
+            <p>Grand Mbao, Sénégal</p>
 
-    </div>
+        </div>
 
-</section>
 
-<!-- INTERETS -->
+        <div class="card">
 
-<section class="section" id="interets">
+            <h4>BFEM — Première du centre</h4>
 
-    <h3 data-fr="Mes Centres d'Intérêt" data-en="My Interests">Mes Centres d'Intérêt</h3>
+            <p>Institut Saint François d'Assise</p>
 
-    <div style="text-align:center;">
+            <p>Tivaoune Peulh, Sénégal</p>
 
-        <span class="tag" data-fr="Nouvelles technologies" data-en="New technologies">Nouvelles technologies</span>
+        </div>
 
-        <span class="tag" data-fr="Informatique" data-en="Computing">Informatique</span>
+    </section>
 
-        <span class="tag" data-fr="Réseaux informatiques" data-en="Computer networks">Réseaux informatiques</span>
 
-        <span class="tag" data-fr="Cybersécurité" data-en="Cybersecurity">Cybersécurité</span>
+    <!-- COMPETENCES -->
 
-        <span class="tag" data-fr="Innovation numérique" data-en="Digital innovation">Innovation numérique</span>
+    <section class="section" id="competences">
 
-        <span class="tag" data-fr="Veille technologique" data-en="Technology monitoring">Veille technologique</span>
+        <h3 data-fr="Mes Compétences" data-en="My Skills">
+            Mes Compétences
+        </h3>
 
-        <span class="tag" data-fr="Apprentissage continu" data-en="Continuous learning">Apprentissage continu</span>
+        <div class="cards">
 
-    </div>
+            <div class="card">
 
-</section>
+                <h4
+                    data-fr="Compétences techniques"
+                    data-en="Technical Skills">
 
-<!-- CONTACT -->
+                    Compétences techniques
 
-<section class="section contact" id="contact">
+                </h4>
 
-    <h3 data-fr="Me Contacter" data-en="Contact Me">Me Contacter</h3>
 
-    <p data-fr="Vous souhaitez échanger avec moi au sujet de mon parcours, de mes compétences ou d'une opportunité professionnelle ?"
-       data-en="Would you like to discuss my background, skills or a professional opportunity?">
-       Vous souhaitez échanger avec moi au sujet de mon parcours, de mes compétences ou d'une opportunité professionnelle ?
-    </p>
+                <div class="competence">
 
-    <div class="contact-links">
+                    <div class="competence-info">
 
-        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=wadekine360@gmail.com&su=Contact%20depuis%20mon%20portfolio"
-   target="_blank">
-    M'envoyer un mail
-        </a>
+                        <span
+                            data-fr="Réseaux informatiques"
+                            data-en="Computer Networks">
+                            Réseaux informatiques
+                        </span>
 
-        <a href="https://www.linkedin.com/in/kin%C3%A9-wade-b4626b449/"
-           target="_blank"
-           rel="noopener noreferrer"
-           data-fr="Mon profil LinkedIn"
-           data-en="My LinkedIn profile">
-           Mon profil LinkedIn
-        </a>
+                        <span>75%</span>
 
-    </div>
+                    </div>
 
-</section>
+                    <div class="barre">
+                        <div class="progression" style="width:75%;"></div>
+                    </div>
 
-<!-- TRADUCTION -->
+                </div>
 
-<script>
 
-function changerLangue(langue) {
+                <div class="competence">
 
-    const elements = document.querySelectorAll("[data-fr][data-en]");
+                    <div class="competence-info">
 
-    elements.forEach(element => {
+                        <span
+                            data-fr="Systèmes numériques"
+                            data-en="Digital Systems">
+                            Systèmes numériques
+                        </span>
 
-        element.textContent = element.getAttribute("data-" + langue);
+                        <span>70%</span>
 
-    });
+                    </div>
 
-    document.documentElement.lang = langue;
+                    <div class="barre">
+                        <div class="progression" style="width:70%;"></div>
+                    </div>
 
-    document.getElementById("lang-fr").classList.toggle(
-        "active", langue === "fr"
-    );
+                </div>
 
-    document.getElementById("lang-en").classList.toggle(
-        "active", langue === "en"
-    );
 
-}
+                <div class="competence">
 
-document.getElementById("lang-fr").addEventListener(
-    "click",
-    function() {
-        changerLangue("fr");
-    }
-);
+                    <div class="competence-info">
 
-document.getElementById("lang-en").addEventListener(
-    "click",
-    function() {
-        changerLangue("en");
-    }
-);
+                        <span
+                            data-fr="Télécommunications"
+                            data-en="Telecommunications">
+                            Télécommunications
+                        </span>
 
-</script>
+                        <span>45%</span>
+
+                    </div>
+
+                    <div class="barre">
+                        <div class="progression" style="width:45%;"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="competence">
+
+                    <div class="competence-info">
+
+                        <span
+                            data-fr="Cybersécurité"
+                            data-en="Cybersecurity">
+                            Cybersécurité
+                        </span>
+
+                        <span>55%</span>
+
+                    </div>
+
+                    <div class="barre">
+                        <div class="progression" style="width:55%;"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="competence">
+
+                    <div class="competence-info">
+
+                        <span
+                            data-fr="Câblage et certification Ethernet (SAÉ)"
+                            data-en="Ethernet Cabling and Certification (SAÉ)">
+
+                            Câblage et certification Ethernet (SAÉ)
+
+                        </span>
+
+                        <span>85%</span>
+
+                    </div>
+
+                    <div class="barre">
+                        <div class="progression" style="width:85%;"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <h4
+                    data-fr="Compétences professionnelles"
+                    data-en="Professional Skills">
+
+                    Compétences professionnelles
+
+                </h4>
+
+                <ul>
+
+                    <li
+                        data-fr="Rigueur et organisation."
+                        data-en="Discipline and organisation.">
+                        Rigueur et organisation.
+                    </li>
+
+                    <li
+                        data-fr="Analyse et résolution de problèmes."
+                        data-en="Analysis and problem-solving.">
+                        Analyse et résolution de problèmes.
+                    </li>
+
+                    <li
+                        data-fr="Esprit logique."
+                        data-en="Logical thinking.">
+                        Esprit logique.
+                    </li>
+
+                    <li
+                        data-fr="Autonomie."
+                        data-en="Independence.">
+                        Autonomie.
+                    </li>
+
+                    <li
+                        data-fr="Esprit d'équipe."
+                        data-en="Teamwork.">
+                        Esprit d'équipe.
+                    </li>
+
+                    <li
+                        data-fr="Persévérance."
+                        data-en="Perseverance.">
+                        Persévérance.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LANGUES -->
+
+    <section class="section" id="langues">
+
+        <h3 data-fr="Mes Langues" data-en="My Languages">
+            Mes Langues
+        </h3>
+
+        <div style="text-align:center;">
+
+            <span class="tag"
+                  data-fr="Français — Bonne maîtrise"
+                  data-en="French — Good proficiency">
+                Français — Bonne maîtrise
+            </span>
+
+            <span class="tag"
+                  data-fr="Wolof — Bonne maîtrise"
+                  data-en="Wolof — Good proficiency">
+                Wolof — Bonne maîtrise
+            </span>
+
+            <span class="tag"
+                  data-fr="Anglais — Pratique orale occasionnelle"
+                  data-en="English — Occasional speaking practice">
+                Anglais — Pratique orale occasionnelle
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTERETS -->
+
+    <section class="section" id="interets">
+
+        <h3
+            data-fr="Mes Centres d'Intérêt"
+            data-en="My Interests">
+
+            Mes Centres d'Intérêt
+
+        </h3>
+
+        <div style="text-align:center;">
+
+            <span class="tag"
+                  data-fr="Nouvelles technologies"
+                  data-en="New technologies">
+                Nouvelles technologies
+            </span>
+
+            <span class="tag"
+                  data-fr="Informatique"
+                  data-en="Computing">
+                Informatique
+            </span>
+
+            <span class="tag"
+                  data-fr="Réseaux informatiques"
+                  data-en="Computer networks">
+                Réseaux informatiques
+            </span>
+
+            <span class="tag"
+                  data-fr="Cybersécurité"
+                  data-en="Cybersecurity">
+                Cybersécurité
+            </span>
+
+            <span class="tag"
+                  data-fr="Innovation numérique"
+                  data-en="Digital innovation">
+                Innovation numérique
+            </span>
+
+            <span class="tag"
+                  data-fr="Veille technologique"
+                  data-en="Technology monitoring">
+                Veille technologique
+            </span>
+
+            <span class="tag"
+                  data-fr="Apprentissage continu"
+                  data-en="Continuous learning">
+                Apprentissage continu
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="section contact" id="contact">
+
+        <h3 data-fr="Me Contacter" data-en="Contact Me">
+            Me Contacter
+        </h3>
+
+        <p
+            data-fr="Vous souhaitez échanger avec moi au sujet de mon parcours, de mes compétences ou d'une opportunité professionnelle ?"
+            data-en="Would you like to discuss my background, skills or a professional opportunity?">
+
+            Vous souhaitez échanger avec moi au sujet de mon parcours, de mes compétences ou d'une opportunité professionnelle ?
+
+        </p>
+
+        <div class="contact-links">
+
+            <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=wadekine360@gmail.com&su=Contact%20depuis%20mon%20portfolio"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-fr="M'envoyer un mail"
+                data-en="Send me an email">
+
+                M'envoyer un mail
+
+            </a>
+
+            <a
+                href="https://www.linkedin.com/in/kin%C3%A9-wade-b4626b449/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-fr="Mon profil LinkedIn"
+                data-en="My LinkedIn profile">
+
+                Mon profil LinkedIn
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- TRADUCTION -->
+
+    <script>
+
+        function changerLangue(langue) {
+
+            const elements = document.querySelectorAll("[data-fr][data-en]");
+
+            elements.forEach(element => {
+
+                element.textContent = element.getAttribute("data-" + langue);
+
+            });
+
+            document.documentElement.lang = langue;
+
+            document.getElementById("lang-fr").classList.toggle(
+                "active", langue === "fr"
+            );
+
+            document.getElementById("lang-en").classList.toggle(
+                "active", langue === "en"
+            );
+
+        }
+
+
+        document.getElementById("lang-fr").addEventListener(
+            "click",
+            function() {
+                changerLangue("fr");
+            }
+        );
+
+
+        document.getElementById("lang-en").addEventListener(
+            "click",
+            function() {
+                changerLangue("en");
+            }
+        );
+
+    </script>
 
 </body>
+
 </html>
